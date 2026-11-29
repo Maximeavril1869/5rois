@@ -63,3 +63,19 @@ Le plateau iPad (affichage commun, signe de vie `jeu = 'plateau'`) a été retir
 ## Livraison : ne jamais mélanger deux versions
 
 À chaque livraison, changer ensemble `APP_VERSION` (app.js), `CACHE` et la liste `FILES` (sw.js), et le `?v=N` des trois `<script>` (index.html) ; le test e2e le vérifie. Le service worker installe et revalide avec `cache: 'reload'` / `'no-cache'` pour contourner le cache HTTP de GitHub Pages (10 min), sinon un vieil `index.html` peut se retrouver avec un nouvel `app.js` (page figée : boutons sans réaction, numéro de version absent).
+
+## Identité visuelle (16, 2026-11-29)
+
+Palette « Minuit » (mode sombre uniquement, iPhone et iPad Pro toujours en sombre).
+
+| Rôle | Valeur |
+|---|---|
+| Fond | #0F1115 |
+| Surfaces | #1A1D24 / #232733 |
+| Bordures | #2C313C |
+| Texte | #E8EAF0 |
+| Texte secondaire | #8B93A7 |
+| Accent | #7C9CFF |
+
+Emplacement : bloc `:root` de `index.html` (`--felt1`, `--gold`, `--cream`…).
+Polices : Avenir Next, titres Avenir Next Condensed (système iOS, rien n'est chargé depuis le réseau).

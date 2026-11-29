@@ -100,3 +100,11 @@ Constat de l'auteur sur son appareil après la v10 : boutons sans réaction, num
 1. Retour de l'auteur (capture) : v13 (+14 px) = « légèrement flou » ; v14 (barre d'état `default`, sans marge) = texte remonté dans le flou. Le flou est un effet d'iOS sur ~75 pt en haut de l'écran.
 2. Plan du jour n'a pas le problème car son titre commence à ~80 pt (zone sûre + 20 px). Ici : marge haute +28 px (titre vers 88 pt). Barre d'état laissée à `default`.
 3. `APP_VERSION` 15, cache `cinqrois-v15`.
+
+## 2026-11-29 — 16 : nouvelle identité visuelle « Minuit » (mode sombre)
+
+- Palette A : fond #0F1115, surfaces #1A1D24 / #232733, bordures #2C313C, texte #E8EAF0, texte secondaire #8B93A7, accent #7C9CFF.
+- Polices : Avenir Next, titres Avenir Next Condensed (polices système d'iOS, aucune police chargée depuis le réseau : l'app reste locale et hors ligne).
+- Couleurs : bloc `:root` de `index.html` (`--felt1`, `--gold`, `--cream`…).
+- Le tapis vert devient bleu nuit ; l'or devient l'accent bleu. Les faces de cartes ne changent pas.
+- Vérifié par captures navigateur (390×844, mode sombre) : aucune erreur de script. Rendu réel sur iPhone / iPad Pro à valider par l'auteur.
