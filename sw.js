@@ -1,8 +1,8 @@
 /* Service worker : met l'application en cache pour jouer hors ligne.
    Les fichiers sont toujours revalidés auprès du serveur (cache: 'no-cache') : le cache HTTP du navigateur (GitHub Pages : 10 min) ne peut plus
    mélanger un vieux index.html avec un nouvel app.js. Les scripts portent en plus ?v=N (index.html), à changer avec CACHE à chaque livraison. */
-var CACHE = 'cinqrois-v16';
-var FILES = ['./', './index.html', './engine.js?v=15', './en-ligne.js?v=15', './app.js?v=15', './manifest.webmanifest',
+var CACHE = 'cinqrois-v17';
+var FILES = ['./', './index.html', './engine.js?v=17', './en-ligne.js?v=17', './app.js?v=17', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', function (e) {
@@ -12,7 +12,7 @@ self.addEventListener('install', function (e) {
 });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (keys) {
-    return Promise.all(keys.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); }));
+    return Promise.all(keys.filter(function (k) { return k.indexOf('cinqrois-v') === 0 && k !== CACHE; }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
 self.addEventListener('fetch', function (e) {

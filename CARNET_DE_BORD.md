@@ -108,3 +108,9 @@ Constat de l'auteur sur son appareil après la v10 : boutons sans réaction, num
 - Couleurs : bloc `:root` de `index.html` (`--felt1`, `--gold`, `--cream`…).
 - Le tapis vert devient bleu nuit ; l'or devient l'accent bleu. Les faces de cartes ne changent pas.
 - Vérifié par captures navigateur (390×844, mode sombre) : aucune erreur de script. Rendu réel sur iPhone / iPad Pro à valider par l'auteur.
+
+## 2026-12-23 — 17 : correction du cache hors ligne
+
+1. Cause : tous les jeux partagent la même adresse GitHub Pages, donc le même espace de caches. À l'activation, `sw.js` effaçait tous les caches sauf le sien, y compris ceux des autres applications, qui ne s'ouvraient alors plus hors ligne.
+2. `sw.js` n'efface plus que les caches dont le nom commence par `cinqrois-v`.
+3. `APP_VERSION` 17, cache `cinqrois-v17`, fichiers `?v=17`.

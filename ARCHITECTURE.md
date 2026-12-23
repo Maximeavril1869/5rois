@@ -79,3 +79,7 @@ Palette « Minuit » (mode sombre uniquement, iPhone et iPad Pro toujours en som
 
 Emplacement : bloc `:root` de `index.html` (`--felt1`, `--gold`, `--cream`…).
 Polices : Avenir Next, titres Avenir Next Condensed (système iOS, rien n'est chargé depuis le réseau).
+
+## Cache partagé entre applications
+
+Toutes les applications du compte partagent la même origine GitHub Pages. `sw.js` ne doit donc effacer que ses propres anciens caches (préfixe `cinqrois-v`), jamais ceux des autres.
