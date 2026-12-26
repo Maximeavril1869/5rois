@@ -7,6 +7,10 @@ Journal des opérations du projet, pour pouvoir le reprendre sans rien perdre. L
 - Modes : contre l'ordinateur, **en ligne** (2 humains sur 2 appareils + ordinateurs), variante solitaire. Passe-passe et face à face supprimés (remplacés par l'en ligne).
 - Version 11 (correctif de cache après v10 ; aides réglables en v10 ; plateau retiré en v9). Testé en navigateur simulé uniquement ; le mode En ligne n'a pas encore été essayé sur de vrais appareils pour ce jeu (il l'a été pour Skyjo, avec la même brique `en-ligne.js`).
 
+## 2026-12-26 — 18 : plus de zoom au double appui
+
+- Correction : un double appui zoomait l’écran sur iPhone. `touch-action: manipulation` posé sur tous les éléments, et garde sur `touchend` (le second appui est rejoué en clic).
+
 ## À faire
 
 - Essayer l'en ligne sur iPhone / iPad / téléphone Android et corriger ce qui sort des essais réels.

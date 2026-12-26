@@ -83,3 +83,7 @@ Polices : Avenir Next, titres Avenir Next Condensed (système iOS, rien n'est ch
 ## Cache partagé entre applications
 
 Toutes les applications du compte partagent la même origine GitHub Pages. `sw.js` ne doit donc effacer que ses propres anciens caches (préfixe `cinqrois-v`), jamais ceux des autres.
+
+## Tactile
+
+Pas de zoom au double appui : style et garde dans le `<head>` de chaque page.
